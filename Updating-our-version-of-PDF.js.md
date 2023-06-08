@@ -9,7 +9,7 @@ To update this origin with a version of mozilla/pdf.js
 
 ```sh
 # Create a new branch e.g. 
-git checkout -b upstream-version-v3.7.107`
+git checkout -b upstream-version-v3.7.107
 
 # Update the upstream tags
 git fetch upstream
