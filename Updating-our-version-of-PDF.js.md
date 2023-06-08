@@ -1,4 +1,4 @@
-This version of PDF.js contains a [tweaked build of mozilla/pdf.js](https://github.com/mozilla/pdf.js/compare/master...5app:pdf.js:master) (referred to as the `upstream` repo)
+This version of PDF.js contains a [tweaked and built version of mozilla/pdf.js web player](https://github.com/mozilla/pdf.js/compare/master...5app:pdf.js:master) (referred to as the `upstream` repo)
 
 ```sh
 # Add the upstream repository
